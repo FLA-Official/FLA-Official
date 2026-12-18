@@ -44,15 +44,19 @@
 
 ---
 
-## 🚀 Projects
+### 🚀 Projects
 
-- 🔹 **Ecommerce**  
- Bacjedb using Go with REST API 
-- 🔹 **TodoList (Jira-style Task Manager)**  
-  Full-stack app using React + Go with REST API
+- 🔹 **ExpanseFlowWeb** \<sub>(🟢 In Active Development)\</sub>
+  Developing a web-based version of **Expanse Flow**, originally available as an iOS application. The project aims to bring its core expense-tracking features to the web, providing users with a seamless way to manage and track their expenses.
+  **Tech Stack:** React, Go (Gin Framework), Firebase (Database & Authentication).
 
+- 🔹 **TodoList (Jira-style Task Manager)** \<sub>(🟡 On Hold)\</sub>
+  Building a full-stack, Jira-inspired task management application designed to help users organize tasks, manage workflows, and collaborate efficiently. Implementing **Role-Based Access Control (RBAC)** for permission management, with **JWT-based authentication** for secure user access.
+  **Tech Stack:** React, Go, PostgreSQL, JWT Authentication, RBAC.
 
-- 🔹 More projects coming soon...
+- 🔹 **Gym Assistant** \<sub>(💡 Planned)\</sub>
+  An upcoming project idea focused on building a digital fitness companion to help users manage workout routines, track fitness progress, and organize their fitness journey. Currently in the planning phase.
+
 
 ---
 
