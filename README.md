@@ -12,13 +12,13 @@
 
 ## 🧠 About Me
 
-💻 Backend Developer specializing in **Go (Golang)**
-🚀 Currently developing **ExpanseFlowWeb**, a web-based transaction and expense management application
-🛠️ Building full-stack applications using **Go, React, and PostgreSQL**
-🏗️ Exploring RESTful API development and backend engineering best practices
-🔐 Implementing **JWT Authentication, Firebase Authentication, and Role-Based Access Control (RBAC)**
-📚 Learning backend architecture, system design, and scalable application development
-🎯 Working towards becoming a well-rounded, professional Software Engineer
+- 💻 Backend Developer specializing in **Go (Golang)**
+- 🚀 Currently developing **ExpanseFlowWeb**, a web-based transaction and expense management application
+- 🛠️ Building full-stack applications using **Go, React, and PostgreSQL**
+- 🏗️ Exploring RESTful API development and backend engineering best practices
+- 🔐 Implementing **JWT Authentication, Firebase Authentication, and Role-Based Access Control (RBAC)**
+- 📚 Learning backend architecture, system design, and scalable application development
+- 🎯 Working towards becoming a well-rounded, professional Software Engineer
 ---
 
 ## 🛠️ Tech Stack
